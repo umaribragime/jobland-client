@@ -31,15 +31,12 @@ export default function Navbar() {
         {authMember ? (
           <Stack className="login-user-box">
             <IconButton aria-label="show 4 unread messages">
-              <Badge badgeContent={4} color="primary">
+              <Badge badgeContent={1} color="primary">
                 <NotificationsNoneIcon />
               </Badge>
             </IconButton>
             <Box className="login-user">
-              <img
-                src="https://i.pinimg.com/736x/79/e8/9f/79e89fdc173fed118526a1d32e1aac61.jpg"
-                alt=""
-              />
+              <img src="./image/default-user.svg" alt="" />
               <span>Justin</span>
               <KeyboardArrowDownIcon />
             </Box>

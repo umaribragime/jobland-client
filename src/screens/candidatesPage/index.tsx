@@ -1,5 +1,5 @@
 const CandidatesPage = () => {
-  return <div> Candiddate Page </div>;
+  return <div> Candidates Page </div>;
 };
 
 export default CandidatesPage;
