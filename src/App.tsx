@@ -1,5 +1,5 @@
-import { Container } from "@mui/material";
 import { Route, Routes } from "react-router";
+import Footer from "./components/footer";
 import Navbar from "./components/navbar";
 import CandidatesPage from "./screens/candidatesPage";
 import CompaniesPage from "./screens/companiesPage";
@@ -8,7 +8,7 @@ import JoinPage from "./screens/joinPage";
 
 function App() {
   return (
-    <Container>
+    <>
       <Navbar />
       <Routes>
         <Route index element={<HomePage />} />
@@ -17,7 +17,8 @@ function App() {
         <Route path="candidates" element={<CandidatesPage />} />
         <Route path="join" element={<JoinPage />} />
       </Routes>
-    </Container>
+      <Footer />
+    </>
   );
 }
 
