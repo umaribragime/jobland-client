@@ -1,3 +1,3 @@
-export default function Adverisement() {
-  return <div> Adverisement </div>;
+export default function Advertisement() {
+  return <div> Advertisement </div>;
 }
