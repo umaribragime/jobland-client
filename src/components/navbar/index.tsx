@@ -18,7 +18,7 @@ export default function Navbar() {
     <div className="navbar">
       <Container className="container">
         <Stack className="logo-section">
-          <img src="/public/logo.svg" alt="" />
+          <img src="/logo.svg" alt="" />
         </Stack>
 
         <Stack className="router-section">
