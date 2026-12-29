@@ -2,6 +2,7 @@
 @use "./reset.scss" as *;
 @use "../font/stylesheet.css";
 @use "./home.scss" as *;
+@use "./general.scss" as *;
 
 .container {
   display: flex;
