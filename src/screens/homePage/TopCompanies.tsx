@@ -1,8 +1,8 @@
 import ChevronRightIcon from "@mui/icons-material/ChevronRight";
-import { Box, Container, Stack } from "@mui/material";
+import { Stack, Box, Container } from "@mui/material";
 import { Link } from "react-router";
 import { Autoplay, Pagination } from "swiper/modules";
-import { Swiper, SwiperSlide } from "swiper/react";
+import { SwiperSlide, Swiper } from "swiper/react";
 
 const topCompanies = [1, 2, 3, 4, 5, 6, 7];
 
@@ -14,7 +14,8 @@ export default function TopCompanies() {
           <Box className="left">
             <span className="title">Top Company Registered</span>
             <p className="desc">
-              Some of the companies we've helped recruit excellent applicants over the years.
+              Some of the companies we've helped recruit excellent applicants
+              over the years.
             </p>
           </Box>
           <Box className="right">
@@ -28,7 +29,6 @@ export default function TopCompanies() {
             slidesPerView={"auto"}
             spaceBetween={15}
             modules={[Autoplay, Pagination]}
-            pagination={true}
             autoplay={{
               delay: 2000,
             }}
@@ -37,7 +37,11 @@ export default function TopCompanies() {
               <SwiperSlide className={"company-slide"} key={"index"}>
                 <Link to={`/companies/companyId`}>
                   <Box className="home-company-card">
-                    <img src={"/icons/default-user.svg"} alt="" className="logo" />
+                    <img
+                      src={"/icons/default-user.svg"}
+                      alt=""
+                      className="logo"
+                    />
                     <strong>Company Name </strong>
 
                     <div>
@@ -50,7 +54,6 @@ export default function TopCompanies() {
                 </Link>
               </SwiperSlide>
             ))}
-            <div className="swiper-company-pagination"></div>
           </Swiper>
         </Stack>
       </Container>

@@ -1,18 +1,18 @@
 @use "./variables.scss" as *;
+
 .home-page {
   position: relative;
   width: 100%;
   height: auto;
 
-  /** Header **/
+  /* HOME HEADER */
   .home-header {
     position: relative;
     width: 100%;
-    height: 760px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    background: var(--Border--Color, rgba(236, 237, 242, 1));
+    background: #ecedf2;
 
     .container {
       padding: 106px 0px 98px 0px;
@@ -39,24 +39,23 @@
           font-weight: 400;
           line-height: normal;
         }
+
         .search {
           margin-top: 55px;
           display: flex;
           flex-direction: column;
 
           .search-box {
-            width: 560px;
-            height: 80px;
             margin-bottom: 32px;
+            width: 570px;
+            height: 80px;
             display: flex;
             flex-direction: row;
             align-items: center;
             justify-content: space-evenly;
             border-radius: 8px;
-            box-sizing: border-box;
             border: 1px solid #ecedf2;
             background: #fff;
-            border-radius: 8px;
             box-shadow: 0px 6px 15px 0px rgba(64, 79, 104, 0.05);
 
             svg {
@@ -74,6 +73,12 @@
               line-height: normal;
               border: none;
               outline: none;
+              color: #696969;
+              font-family: $font;
+              font-size: 15px;
+              font-style: normal;
+              font-weight: 400;
+              line-height: normal;
             }
 
             button {
@@ -92,6 +97,7 @@
               line-height: normal;
             }
           }
+
           .search-result {
             strong {
               color: #202124;
@@ -101,6 +107,7 @@
               font-weight: 400;
               line-height: normal;
             }
+
             span {
               margin-left: 20px;
               color: #696969;
@@ -113,15 +120,17 @@
           }
         }
       }
+
       .right {
         position: relative;
         display: flex;
 
-        .home-header {
+        .homeHeader {
           width: 523px;
           height: 555px;
           border-radius: 30px;
         }
+
         .box {
           padding: 17px;
           border-radius: 8px;
@@ -136,14 +145,14 @@
             flex-direction: row;
             align-items: center;
 
-            div.icon-box {
+            div {
               width: 44px;
               height: 44px;
               display: flex;
               align-items: center;
               justify-content: center;
               border-radius: 8px;
-              background: #f8f3c8;
+              background: #fef2d9;
               box-shadow: 0px 40px 30px 0px rgba(25, 25, 46, 0.04);
 
               img {
@@ -181,12 +190,13 @@
               font-weight: 400;
               line-height: normal;
             }
+
             .wrapper {
               position: relative;
               margin-top: 15px;
-              display: flex;
               left: 35px;
               width: auto;
+              display: flex;
               flex-direction: row;
 
               div {
@@ -199,40 +209,45 @@
                 border-radius: 44px;
                 border: 2px solid #fff;
                 background-color: #d1dae5;
-              }
-              .two {
-                right: 15px;
-              }
-              .three {
-                right: 30px;
-              }
-              .four {
-                right: 47px;
-              }
-              .five {
-                right: 62px;
-              }
 
-              img {
-                width: 100%;
-                height: 100%;
-                border-radius: 50%;
-              }
+                &.two {
+                  right: 15px;
+                }
 
-              span {
-                color: #000;
-                font-family: $font;
-                font-size: 25px;
-                font-style: normal;
-                font-weight: 400;
-                line-height: normal;
+                &.three {
+                  right: 30px;
+                }
+
+                &.four {
+                  right: 47px;
+                }
+
+                &.five {
+                  right: 62px;
+                }
+
+                img {
+                  width: 100%;
+                  height: 100%;
+                  border-radius: 50%;
+                }
+
+                span {
+                  color: #000;
+                  font-family: $font;
+                  font-size: 25px;
+                  font-style: normal;
+                  font-weight: 400;
+                  line-height: normal;
+                }
               }
             }
           }
+
           &.three {
             position: absolute;
             top: 372px;
-            right: 0px;
+            right: 0;
             flex-direction: row;
             align-items: center;
 
@@ -251,6 +266,7 @@
                 height: 22px;
               }
             }
+
             div.text-box {
               margin-left: 17px;
               margin-right: 10px;
@@ -338,6 +354,7 @@
                 line-height: normal;
               }
             }
+
             div.small-icon {
               width: 26px;
               height: 26px;
@@ -354,15 +371,14 @@
     }
   }
 
-  /** Job Categories **/
-  .job-categories {
+  /* JOB CATEGORY */
+  .job-category {
+    position: relative;
+    padding: 100px 0px;
     width: 100%;
     height: auto;
-    padding: 100px 0px;
-    position: relative;
     display: flex;
     flex-direction: row;
-    align-items: center;
 
     .container {
       flex-direction: column;
@@ -385,68 +401,69 @@
         font-style: normal;
         font-weight: 400;
         line-height: normal;
-        align-self: center;
       }
-    }
 
-    .wrapper {
-      display: flex;
-      margin-top: 25px;
-      width: 100%;
-      flex-direction: row;
-      flex-wrap: wrap;
-      gap: 30px;
-
-      .category-card {
-        width: 410px;
-        height: 230px;
+      .wrapper {
+        margin-top: 25px;
+        width: 100%;
         display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        border-radius: 8px;
-        border: 1px solid #ecedf2;
-        background-color: #fff;
-        transition: transform 0.3s;
-        cursor: pointer;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 30px;
 
-        &:hover {
-          opacity: 1;
-          transform: scale(1.05);
-          box-shadow: 0px 6px 15px 0px rgba(64, 79, 104, 0.05);
-        }
-
-        div {
-          margin-bottom: 24px;
-          width: 70px;
-          height: 70px;
+        .category-card {
+          width: 410px;
+          height: 230px;
           display: flex;
-          align-items: center;
+          flex-direction: column;
           justify-content: center;
+          align-items: center;
           border-radius: 8px;
-          background: #d4f4f8;
+          border: 1px solid #ecedf2;
+          background: #fff;
+          transition: transform 0.3s;
+          cursor: pointer;
 
-          img {
-            width: 35px;
-            height: 35px;
+          &:hover {
+            opacity: 1;
+            transform: scale(1.05);
+            box-shadow: 0px 6px 15px 0px rgba(64, 79, 104, 0.05);
           }
-        }
-        span {
-          color: #202124;
-          font-family: $font;
-          font-size: 18px;
-          font-style: normal;
-          font-weight: 500;
-          line-height: normal;
-        }
-        p {
-          margin-top: 3px;
-          color: #696969;
-          font-family: $font;
-          font-size: 14px;
-          font-style: normal;
-          font-weight: 500;
-          line-height: normal;
+
+          div {
+            margin-bottom: 24px;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background: #d4f4f8;
+
+            img {
+              width: 35px;
+              height: 35px;
+            }
+          }
+
+          span {
+            color: #202124;
+            font-family: $font;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+          }
+
+          p {
+            margin-top: 3px;
+            color: #696969;
+            font-family: $font;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+          }
         }
       }
     }
@@ -528,6 +545,7 @@
       }
     }
   }
+
   /* ADVERTISEMENTS */
   .advertisements {
     position: relative;

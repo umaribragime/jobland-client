@@ -1,19 +1,25 @@
-@use "./variables.scss" as *;
-@use "./reset.scss" as *;
+@use "./reset" as *;
 @use "../font/stylesheet.css";
-@use "./home.scss" as *;
-@use "./general.scss" as *;
+@use "./variables" as *;
+@use "./general" as *;
+@use "./home" as *;
+@use "./jobs" as *;
+@use "./company" as *;
+@use "./candidant" as *;
+@use "./myPage" as *;
+@use "./admin" as *;
+@use "./join" as *;
 
 .container {
   display: flex;
 }
 
 .navbar {
-  background: #fff;
   position: sticky;
   top: 0;
   z-index: 9;
   width: 100%;
+  background-color: white;
 
   .container {
     padding: 30px 0;
@@ -32,10 +38,9 @@
           margin-right: 40px;
 
           a {
-            color: var(--Color-Two, rgba(32, 33, 36, 1));
+            color: rgba(32, 33, 36, 1);
 
             font-family: $font;
-            font-style: normal;
             font-size: 15px;
             font-weight: 400;
             line-height: 18px;
@@ -46,47 +51,11 @@
       }
     }
 
-    .login-section {
-      display: flex;
-      flex-direction: row;
-      width: 276px;
-      justify-content: space-between;
-
-      .reg-button {
-        width: 146px;
-        height: 50px;
-        border-radius: 8px;
-        background: #eff4fc;
-
-        color: var(--Color-One, rgba(25, 103, 210, 1));
-
-        font-family: $font;
-        font-size: 16px;
-        font-weight: 400;
-        line-height: 19px;
-        letter-spacing: 0%;
-      }
-      .login-button {
-        width: 140px;
-        height: 50px;
-        border-radius: 8px;
-
-        background: var(--Color-One, rgba(25, 103, 210, 1));
-
-        color: var(--Color-White, rgba(255, 255, 255, 1));
-
-        font-family: $font;
-        font-size: 20px;
-        font-weight: 400;
-        line-height: 24px;
-        letter-spacing: 0%;
-      }
-    }
     .login-user-box {
-      display: flex;
-      flex-direction: row;
       width: 276px;
       height: 50px;
+      display: flex;
+      flex-direction: row;
       justify-content: flex-end;
       align-items: center;
 
@@ -113,7 +82,45 @@
           font-weight: 400;
           line-height: 18px;
           letter-spacing: 0%;
+          text-align: left;
         }
+      }
+    }
+
+    .login-section {
+      width: 276px;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+
+      .reg-btn {
+        width: 106px;
+        height: 50px;
+        border-radius: 8px;
+        background: #eff4fc;
+
+        color: var(--Color-One, rgba(25, 103, 210, 1));
+
+        font-family: $font;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 19px;
+        letter-spacing: 0%;
+      }
+
+      .login-btn {
+        width: 140px;
+        height: 50px;
+        border-radius: 8px;
+        background: var(--Color-One, rgba(25, 103, 210, 1));
+
+        color: var(--Color-White, rgba(255, 255, 255, 1));
+
+        font-family: $font;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 24px;
+        letter-spacing: 0%;
       }
     }
   }

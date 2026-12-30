@@ -1,5 +1,5 @@
+import { Stack, Box, Container } from "@mui/material";
 import ChevronRightIcon from "@mui/icons-material/ChevronRight";
-import { Box, Container, Stack } from "@mui/material";
 import { Link } from "react-router";
 import JobCard from "../../components/card/JobCard";
 
@@ -12,7 +12,9 @@ export default function FeaturedJobs() {
         <Stack className="info-sec">
           <Box className="left">
             <span className="title">Featured Jobs</span>
-            <p className="desc">Know your worth and find the job that qualify your life</p>
+            <p className="desc">
+              Know your worth and find the job that qualify your life
+            </p>
           </Box>
           <Box className="right">
             <Link to={"/jobs"}>Browse All</Link>

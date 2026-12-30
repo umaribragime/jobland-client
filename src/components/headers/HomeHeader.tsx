@@ -1,5 +1,5 @@
-import SearchIcon from "@mui/icons-material/Search";
 import { Box, Container, Stack } from "@mui/material";
+import SearchIcon from "@mui/icons-material/Search";
 
 export default function HomeHeader() {
   return (
@@ -7,25 +7,28 @@ export default function HomeHeader() {
       <Container className="container">
         <Stack className="left">
           <span className="title">
-            Find a Perfect <br /> Candidate
+            Find a Prefect <br /> Candidate
           </span>
-          <p className="desc"> Find Jobs, Employment & Career Opportunities </p>
+          <p className="desc">Find Jobs, Employment & Career Opportunities</p>
           <Box className="search">
             <div className="search-box">
               <SearchIcon />
-              <input type="text" placeholder="job title, keywords, or company" />
+              <input
+                type="text"
+                placeholder="Job title, keywords, or company"
+              />
               <button>Find Jobs</button>
             </div>
             <div className="search-result">
-              <strong>Popular Searches</strong>
-              <span> Designer, Developer, Web, Java, Senior, Engineer</span>
+              <strong>Popular Searches: </strong>
+              <span>Designer, Developer, Web, IOS, PHP, Senior, Engineer</span>
             </div>
           </Box>
         </Stack>
         <Stack className="right">
-          <img src="/image/home-header.png" alt="" className="home-header" />
+          <img src="/image/home-header.png" alt="" className="homeHeader" />
           <div className="box one">
-            <div className="icon-box">
+            <div>
               <img src="/icons/message.svg" alt="" />
             </div>
             <span>
@@ -34,18 +37,19 @@ export default function HomeHeader() {
             </span>
           </div>
           <div className="box two">
+            <span>10k+ Candidates</span>
             <div className="wrapper">
               <div className="one">
-                <img src="/image/home-header.png" alt="" />
+                <img src="image/home-header.png" alt="" />
               </div>
               <div className="two">
-                <img src="/image/home-header.png" alt="" />
+                <img src="image/home-header.png" alt="" />
               </div>
               <div className="three">
-                <img src="/image/home-header.png" alt="" />
+                <img src="image/home-header.png" alt="" />
               </div>
               <div className="four">
-                <img src="/image/home-header.png" alt="" />
+                <img src="image/home-header.png" alt="" />
               </div>
               <div className="five">
                 <span>+</span>
