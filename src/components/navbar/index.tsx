@@ -1,8 +1,8 @@
-import { Badge, Box, Container, Menu, MenuItem, Stack } from "@mui/material";
-import { NavLink } from "react-router";
-import NotificationsNoneIcon from "@mui/icons-material/NotificationsNone";
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
+import NotificationsNoneIcon from "@mui/icons-material/NotificationsNone";
+import { Badge, Box, Container, Menu, MenuItem, Stack } from "@mui/material";
 import { useState } from "react";
+import { NavLink } from "react-router";
 
 export default function Navbar() {
   const authMember = true;
@@ -23,7 +23,7 @@ export default function Navbar() {
         {/* LOGO SECTION */}
         <Stack className="logo-section">
           <NavLink to="/">
-            <img src="/logo.webp" alt="" />
+            <img src="/logo.svg" alt="" />
           </NavLink>
         </Stack>
 

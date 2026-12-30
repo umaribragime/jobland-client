@@ -1,8 +1,8 @@
-import { Stack, Box, Container } from "@mui/material";
 import FacebookIcon from "@mui/icons-material/Facebook";
-import TwitterIcon from "@mui/icons-material/Twitter";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
+import TwitterIcon from "@mui/icons-material/Twitter";
+import { Box, Container, Stack } from "@mui/material";
 
 export default function Footer() {
   return (
@@ -11,13 +11,13 @@ export default function Footer() {
         <Container className="container">
           <Stack className="top">
             <Box className="main-info">
-              <img src="/logo.webp" alt="" />
+              <img src="/logo.svg" alt="" />
 
               <h6>Call us</h6>
               <span>123 456 7890</span>
               <p>
-                329 Queensberry Street, North Melbourne VIC <br /> 3051,
-                Australia. <br /> support@jobio.com
+                329 Queensberry Street, North Melbourne VIC <br /> 3051, Australia. <br />{" "}
+                support@jobio.com
               </p>
             </Box>
             <Box className="for-type">
