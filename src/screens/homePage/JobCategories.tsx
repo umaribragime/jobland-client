@@ -15,7 +15,7 @@ export default function JobCategories() {
   return (
     <Stack className="job-categories">
       <Container className="container">
-        <span className="title">Popular Job Ctegories</span>
+        <span className="title">Popular Job Categories</span>
         <p className="desc"> 2020 jobs live - 293 added today. </p>
 
         <Stack className="wrapper">
