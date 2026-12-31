@@ -1,3 +1,4 @@
+import KeyboardArrowDownRoundedIcon from "@mui/icons-material/KeyboardArrowDownRounded";
 import {
   Box,
   Link,
@@ -9,11 +10,10 @@ import {
   TableBody,
   styled,
 } from "@mui/material";
-import KeyboardArrowDownRoundedIcon from "@mui/icons-material/KeyboardArrowDownRounded";
+import TableCell, { tableCellClasses } from "@mui/material/TableCell";
 import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
-import TableCell, { tableCellClasses } from "@mui/material/TableCell";
 import { useState } from "react";
 
 const StyledTableCell = styled(TableCell)(() => ({
@@ -51,7 +51,8 @@ export default function JobList() {
   const [statusAnchor, setStatusAnchor] = useState<{
     [key: string]: HTMLElement | null;
   }>({});
-  const [filterName, setFilterName] = useState("All");
+  // const [filterName, setFilterName] = useState("All");
+  const [filterName] = useState("All");
 
   const sortingClickHandler = (e: any) => {
     setAnchorEl(e.currentTarget);
@@ -115,15 +116,9 @@ export default function JobList() {
                   <StyledTableRow>
                     <StyledTableCell>Senior React Developer</StyledTableCell>
                     <StyledTableCell align="center">Google</StyledTableCell>
+                    <StyledTableCell align="center">Development</StyledTableCell>
                     <StyledTableCell align="center">
-                      Development
-                    </StyledTableCell>
-                    <StyledTableCell align="center">
-                      <Link
-                        component="button"
-                        variant="body2"
-                        sx={{ fontWeight: "bold" }}
-                      >
+                      <Link component="button" variant="body2" sx={{ fontWeight: "bold" }}>
                         15
                       </Link>
                     </StyledTableCell>
@@ -158,11 +153,7 @@ export default function JobList() {
                     <StyledTableCell align="center">Amazon</StyledTableCell>
                     <StyledTableCell align="center">Management</StyledTableCell>
                     <StyledTableCell align="center">
-                      <Link
-                        component="button"
-                        variant="body2"
-                        sx={{ fontWeight: "bold" }}
-                      >
+                      <Link component="button" variant="body2" sx={{ fontWeight: "bold" }}>
                         32
                       </Link>
                     </StyledTableCell>

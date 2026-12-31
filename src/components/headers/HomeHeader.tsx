@@ -1,5 +1,5 @@
-import { Box, Container, Stack } from "@mui/material";
 import SearchIcon from "@mui/icons-material/Search";
+import { Box, Container, Stack } from "@mui/material";
 
 export default function HomeHeader() {
   return (
@@ -7,16 +7,13 @@ export default function HomeHeader() {
       <Container className="container">
         <Stack className="left">
           <span className="title">
-            Find a Prefect <br /> Candidate
+            Find a Perfect <br /> Candidate
           </span>
           <p className="desc">Find Jobs, Employment & Career Opportunities</p>
           <Box className="search">
             <div className="search-box">
               <SearchIcon />
-              <input
-                type="text"
-                placeholder="Job title, keywords, or company"
-              />
+              <input type="text" placeholder="Job title, keywords, or company" />
               <button>Find Jobs</button>
             </div>
             <div className="search-result">

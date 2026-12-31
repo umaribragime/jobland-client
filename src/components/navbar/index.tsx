@@ -53,7 +53,7 @@ export default function Navbar() {
             </Badge>
 
             <Box className="login-user" onClick={handleClick}>
-              <img src="./image/default-user.svg" alt="" />
+              <img src="/image/default-user.svg" alt="" />
               <span>Justin</span>
               <KeyboardArrowDownIcon />
             </Box>

@@ -1,20 +1,11 @@
-import {
-  Box,
-  Menu,
-  MenuItem,
-  Pagination,
-  Stack,
-  Table,
-  TableBody,
-  styled,
-} from "@mui/material";
 import KeyboardArrowDownRoundedIcon from "@mui/icons-material/KeyboardArrowDownRounded";
+import { Box, Menu, MenuItem, Pagination, Stack, Table, TableBody, styled } from "@mui/material";
+import TableCell, { tableCellClasses } from "@mui/material/TableCell";
 import TableContainer from "@mui/material/TableContainer";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
-import TableCell, { tableCellClasses } from "@mui/material/TableCell";
-import { AntSwitch } from "../../MaterialTheme/styled";
 import { useState } from "react";
+import { AntSwitch } from "../../MaterialTheme/styled";
 
 const StyledTableCell = styled(TableCell)(() => ({
   [`&.${tableCellClasses.head}`]: {
@@ -47,7 +38,8 @@ const StyledTableRow = styled(TableRow)(() => ({
 }));
 
 export default function MemberList() {
-  const [filterName, setFilterName] = useState<string>("All");
+  // const [filterName, setFilterName] = useState<string>("All");
+  const [filterName] = useState("All");
   const [anchorEl, setAnchorEl] = useState<null | HTMLElement>(null);
   const [typeAnchor, setTypeAnchor] = useState<{
     [key: string]: HTMLElement | null;
@@ -115,28 +107,18 @@ export default function MemberList() {
                   <StyledTableRow>
                     <StyledTableCell>
                       <div className="img-box">
-                        <img
-                          src="/icons/default-user.svg"
-                          alt=""
-                          className="user-img"
-                        />
+                        <img src="/icons/default-user.svg" alt="" className="user-img" />
                         <span>Jonibek</span>
                       </div>
                     </StyledTableCell>
-                    <StyledTableCell align="center">
-                      +998901234567
-                    </StyledTableCell>
+                    <StyledTableCell align="center">+998901234567</StyledTableCell>
                     <StyledTableCell align="center">
                       <div className="switch-box">
                         <AntSwitch checked={true} />
                       </div>
                     </StyledTableCell>
                     <StyledTableCell align="center">
-                      <span
-                        onClick={(e: any) => typeClickHandler(e, "member?.id")}
-                      >
-                        COMPANY
-                      </span>
+                      <span onClick={(e: any) => typeClickHandler(e, "member?.id")}>COMPANY</span>
                       <Menu
                         sx={{ mt: "20px" }}
                         anchorEl={typeAnchor["member?.id"]}
@@ -182,17 +164,11 @@ export default function MemberList() {
                   <StyledTableRow>
                     <StyledTableCell>
                       <div className="img-box">
-                        <img
-                          src="/icons/default-user.svg"
-                          alt=""
-                          className="user-img"
-                        />
+                        <img src="/icons/default-user.svg" alt="" className="user-img" />
                         <span>Admin</span>
                       </div>
                     </StyledTableCell>
-                    <StyledTableCell align="center">
-                      +998901234568
-                    </StyledTableCell>
+                    <StyledTableCell align="center">+998901234568</StyledTableCell>
                     <StyledTableCell align="center">-</StyledTableCell>
                     <StyledTableCell align="center">
                       <span>ADMIN</span>
