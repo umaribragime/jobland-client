@@ -1,7 +1,24 @@
 import SearchIcon from "@mui/icons-material/Search";
 import { Box, Container, Stack } from "@mui/material";
+import { useEffect, useState } from "react";
 
 export default function HomeHeader() {
+  const [count, setCount] = useState<number>(0);
+  const [value, setValue] = useState<boolean>(true);
+
+  /* Handlers */
+  useEffect(() => {
+    setCount(count + 1);
+
+    return () => {
+      console.log("component Did Update!");
+    };
+  }, [value]);
+
+  const buttonHandler = () => {
+    setValue(!value);
+  };
+
   return (
     <div className="home-header">
       <Container className="container">
@@ -9,12 +26,13 @@ export default function HomeHeader() {
           <span className="title">
             Find a Perfect <br /> Candidate
           </span>
+          <span className="title"> {count} </span>
           <p className="desc">Find Jobs, Employment & Career Opportunities</p>
           <Box className="search">
             <div className="search-box">
               <SearchIcon />
               <input type="text" placeholder="Job title, keywords, or company" />
-              <button>Find Jobs</button>
+              <button onClick={buttonHandler}>Find Jobs</button>
             </div>
             <div className="search-result">
               <strong>Popular Searches: </strong>
